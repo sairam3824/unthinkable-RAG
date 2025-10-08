@@ -1,0 +1,19 @@
+{
+  "name": "hybrid",
+  "version": "1.0.0",
+  "description": "Hybrid FastAPI + OpenAI Agent SDK RAG system",
+  "main": "run_agent.js",
+  "type": "module",
+  "scripts": {
+    "start": "uvicorn app:app --host 0.0.0.0 --port 10000",
+    "install-agents": "npm install @openai/agents@latest openai@latest dotenv"
+  },
+  "keywords": ["openai", "agents", "fastapi", "rag", "hybrid", "vectorstore"],
+  "author": "Saiii",
+  "license": "MIT",
+  "dependencies": {
+    "@openai/agents": "^0.4.0",
+    "dotenv": "^17.2.3",
+    "openai": "^4.58.1"
+  }
+}

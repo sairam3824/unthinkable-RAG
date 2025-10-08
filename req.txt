@@ -1,0 +1,19 @@
+conda create -n openai_rag python=3.11 -y
+conda activate openai_rag
+pip install fastapi uvicorn openai PyMuPDF python-dotenv
+pip install streamlit requests
+
+
+uvicorn app:app --reload
+streamlit run frontend.py
+
+
+pip install langchain openai python-dotenv
+pip install langchain openai tiktoken faiss-cpu
+
+
+
+node -v
+npm -v
+npm init -y
+npm install @openai/agents openai dotenv
