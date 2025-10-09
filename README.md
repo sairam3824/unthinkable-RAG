@@ -157,6 +157,7 @@ streamlit run frontend.py
 ```
 
 ## 📖 Usage Guide
+<img width="1687" height="856" alt="image" src="https://github.com/user-attachments/assets/6b4c161e-606f-469c-9375-11cb9b16577c" />
 
 ### Step 1: Access the Interface
 1. Open your browser and navigate to `http://localhost:8501`
