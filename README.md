@@ -163,7 +163,8 @@ streamlit run frontend.py
 1. Open your browser and navigate to `http://localhost:8501`
 2. You'll see the AI Research Platform interface
 
-![AI Research Platform Interface](https://via.placeholder.com/800x600/1a1a1a/ffffff?text=AI+Research+Platform+Interface)
+<img width="954" height="736" alt="image" src="https://github.com/user-attachments/assets/cb7648c1-e570-45e0-9e29-dbe3dc817c76" />
+
 *Upload PDFs and interact with the AI-powered research assistant*
 
 ### Step 2: Upload Documents
@@ -171,6 +172,7 @@ streamlit run frontend.py
 2. Choose one or more research papers, articles, or documents
 3. Click "📤 Upload to Knowledge Base"
 4. Wait for the indexing process to complete
+<img width="863" height="806" alt="image" src="https://github.com/user-attachments/assets/88758ff7-b9e0-4ced-a9bb-323a19035ced" />
 
 ### Step 3: Ask Questions
 1. Enter your question in the text area
@@ -179,8 +181,8 @@ streamlit run frontend.py
    - "Summarize the methodology used in the studies"
    - "What are the key limitations mentioned?"
 3. Click "🔍 Ask" to get AI-powered responses
+<img width="729" height="780" alt="image" src="https://github.com/user-attachments/assets/f61a8455-3370-49ea-a994-5af06ba8c9c3" />
 
-![Query Interface and AI Response](https://via.placeholder.com/800x600/1a1a1a/ffffff?text=Query+Interface+and+AI+Response)
 *Ask questions about your uploaded documents and receive detailed AI-powered answers with citations*
 
 ## 🔌 API Endpoints
