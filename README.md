@@ -1,4 +1,4 @@
-# 🧠 Unthinkable RAG - AI-Powered Research Assistant
+# 🧠 Unthinkable RAG - AI-Powered Knowledge-base Search Engine
 
 A sophisticated Retrieval-Augmented Generation (RAG) system that combines FastAPI backend with OpenAI's Agent SDK to provide intelligent document-based question answering. Upload research PDFs and get accurate, context-aware responses powered by advanced AI workflows.
 
