@@ -12,7 +12,7 @@ A sophisticated Retrieval-Augmented Generation (RAG) system that combines FastAP
 
 Watch the AI Research Assistant in action:
 
-[![Demo Video](https://img.shields.io/badge/📹-Watch_Demo-red?style=for-the-badge)](https://drive.google.com/file/d/1M7-dGRjdWBuxTZA9CuX26ZS9pmWCHh0A/view?usp=sharing)
+[[Demo Video]](https://drive.google.com/file/d/1M7-dGRjdWBuxTZA9CuX26ZS9pmWCHh0A/view?usp=sharing)
 
 *Click above to view the complete demonstration of uploading PDFs and querying the AI agent*
 
