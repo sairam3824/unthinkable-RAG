@@ -8,6 +8,15 @@ A sophisticated Retrieval-Augmented Generation (RAG) system that combines FastAP
 ![Streamlit](https://img.shields.io/badge/Streamlit-UI-red.svg)
 ![Node.js](https://img.shields.io/badge/Node.js-Agent%20SDK-orange.svg)
 
+## 🎥 Demo Video
+
+Watch the AI Research Assistant in action:
+
+[![Demo Video](https://img.shields.io/badge/📹-Watch_Demo-red?style=for-the-badge)](https://drive.google.com/file/d/1M7-dGRjdWBuxTZA9CuX26ZS9pmWCHh0A/view?usp=sharing)
+
+*Click above to view the complete demonstration of uploading PDFs and querying the AI agent*
+
+
 ## 🚀 Features
 
 - **📄 PDF Document Processing**: Upload and index multiple research PDFs
