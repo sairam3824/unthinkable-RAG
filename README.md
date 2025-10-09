@@ -278,7 +278,7 @@ export DEBUG=1
 
 ## 📄 License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+This project is licensed under the Apache License - see the [LICENSE](LICENSE) file for details.
 
 ## 🙏 Acknowledgments
 
@@ -289,8 +289,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📞 Support
 
-For support, please open an issue in the GitHub repository or contact the development team.
-
+For support, please open an issue in the GitHub repository or contact the developer.
+MARURI SAI RAMA LINGA REDDY 
+sairam.maruri@gmail.com
 ---
-
-**Built with ❤️ by the Unthinkable team**
