@@ -234,8 +234,6 @@ The AI agent is configured in `run_agent.js`:
 - **Vector Store ID**: Configured for document search
 - **Instructions**: Optimized for research document analysis
 
-![AI Agent Workflow Configuration](https://via.placeholder.com/800x600/1a1a1a/ffffff?text=AI+Agent+Workflow+Configuration)
-*Visual workflow builder showing agent configuration with GPT-5 model and vector store integration*
 
 ## 📁 Project Structure
 
