@@ -162,6 +162,9 @@ streamlit run frontend.py
 1. Open your browser and navigate to `http://localhost:8501`
 2. You'll see the AI Research Platform interface
 
+![AI Research Platform Interface](https://via.placeholder.com/800x600/1a1a1a/ffffff?text=AI+Research+Platform+Interface)
+*Upload PDFs and interact with the AI-powered research assistant*
+
 ### Step 2: Upload Documents
 1. Click "Browse files" to select PDF documents
 2. Choose one or more research papers, articles, or documents
@@ -175,6 +178,9 @@ streamlit run frontend.py
    - "Summarize the methodology used in the studies"
    - "What are the key limitations mentioned?"
 3. Click "🔍 Ask" to get AI-powered responses
+
+![Query Interface and AI Response](https://via.placeholder.com/800x600/1a1a1a/ffffff?text=Query+Interface+and+AI+Response)
+*Ask questions about your uploaded documents and receive detailed AI-powered answers with citations*
 
 ## 🔌 API Endpoints
 
@@ -215,6 +221,9 @@ The AI agent is configured in `run_agent.js`:
 - **Reasoning Effort**: Medium (balanced performance/quality)
 - **Vector Store ID**: Configured for document search
 - **Instructions**: Optimized for research document analysis
+
+![AI Agent Workflow Configuration](https://via.placeholder.com/800x600/1a1a1a/ffffff?text=AI+Agent+Workflow+Configuration)
+*Visual workflow builder showing agent configuration with GPT-5 model and vector store integration*
 
 ## 📁 Project Structure
 
@@ -278,7 +287,7 @@ export DEBUG=1
 
 ## 📄 License
 
-This project is licensed under the Apache License - see the [LICENSE](LICENSE) file for details.
+This project is licensed under the Apache License 2.0 - see the [LICENSE](LICENSE) file for details.
 
 ## 🙏 Acknowledgments
 
@@ -289,7 +298,8 @@ This project is licensed under the Apache License - see the [LICENSE](LICENSE) f
 
 ## 📞 Support
 
-For support, please open an issue in the GitHub repository or contact the developer.
-MARURI SAI RAMA LINGA REDDY 
-sairam.maruri@gmail.com
+For support, please open an issue in the GitHub repository or contact the development team.
+
 ---
+
+**Built with ❤️ by the Unthinkable team**
