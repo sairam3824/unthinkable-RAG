@@ -6,7 +6,7 @@ dotenv.config();
 const client = new OpenAI({ apiKey: process.env.OPENAI_API_KEY });
 
 // --- Tool: vector store search ---
-const fileSearch = fileSearchTool(["vs_68e675fcacb4819192a179c0377284b7"]);
+const fileSearch = fileSearchTool([os.dotenv("filesearchkey")]);
 
 // --- Define your agent ---
 const myAgent = new Agent({
