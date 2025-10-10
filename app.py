@@ -13,7 +13,7 @@ client = OpenAI(api_key=os.getenv("OPENAI_API_KEY"))
 
 # Your constants
 VECTOR_STORE_NAME = os.getenv("VECTOR_STORE_NAME", "research_knowledgebase")
-WORKFLOW_ID = "wf_68e6728c3f508190ae075b08ea821c0a0fce1f2eafb9eda1"  # ✅ Published workflow ID
+WORKFLOW_ID = os.getenv("WORKFLOW_ID")  
 
 # ----------------------------
 # Helper: Extract text (optional validation)
