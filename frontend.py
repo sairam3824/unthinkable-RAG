@@ -3,9 +3,9 @@ import requests
 
 BACKEND_URL = "http://127.0.0.1:8000"
 
-st.set_page_config(page_title="AI Research Platform", page_icon="🧠", layout="centered")
+st.set_page_config(page_title="Insight RAG", page_icon="🧠", layout="centered")
 
-st.title("📚 AI-Powered Research Assistant")
+st.title("📚 Insight RAG: AI Research Assistant")
 st.markdown("Upload your research PDFs and ask questions grounded in them.")
 
 # --- Step 1: Upload PDFs ---

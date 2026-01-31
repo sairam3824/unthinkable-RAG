@@ -1,10 +1,10 @@
-# 🧠 Unthinkable RAG - AI-Powered Knowledge-base Search Engine
+# 🧠 Insight RAG - AI-Powered Knowledge-base Search Engine
 
 A sophisticated Retrieval-Augmented Generation (RAG) system that combines FastAPI backend with OpenAI's Agent SDK to provide intelligent document-based question answering. Upload research PDFs and get accurate, context-aware responses powered by advanced AI workflows.
 
 ![Python](https://img.shields.io/badge/Python-3.11+-blue.svg)
 ![FastAPI](https://img.shields.io/badge/FastAPI-Latest-green.svg)
-![OpenAI](https://img.shields.io/badge/OpenAI-GPT--5-purple.svg)
+![OpenAI](https://img.shields.io/badge/OpenAI-o1-purple.svg)
 ![Streamlit](https://img.shields.io/badge/Streamlit-UI-red.svg)
 ![Node.js](https://img.shields.io/badge/Node.js-Agent%20SDK-orange.svg)
 
@@ -21,7 +21,7 @@ Watch the AI Research Assistant in action:
 
 - **📄 PDF Document Processing**: Upload and index multiple research PDFs
 - **🔍 Intelligent Search**: Vector-based semantic search across documents
-- **🤖 AI-Powered Responses**: GPT-5 powered agent with reasoning capabilities
+- **🤖 AI-Powered Responses**: o1 powered agent with reasoning capabilities using OpenAI Agent SDK
 - **🌐 Modern Web Interface**: Clean, intuitive Streamlit frontend
 - **⚡ Fast API Backend**: High-performance FastAPI server
 - **🔄 Hybrid Architecture**: Combines OpenAI Files API with Agent SDK
@@ -43,7 +43,7 @@ graph TB
     I --> J[Node.js Agent Runner]
     J --> K[OpenAI Agent SDK]
     K --> L[Vector Store Search]
-    L --> M[GPT-5 Reasoning]
+    L --> M[o1 Reasoning]
     M --> N[Contextual Response]
     N --> O[User Interface]
 ```
@@ -60,7 +60,7 @@ graph TB
    - User submits question through frontend
    - FastAPI forwards query to Node.js agent runner
    - OpenAI Agent SDK searches vector store for relevant context
-   - GPT-5 generates response using retrieved context and reasoning
+   - o1 generates response using retrieved context and reasoning
 
 3. **Response Delivery**:
    - AI-generated answer is returned through the pipeline
@@ -70,8 +70,8 @@ graph TB
 
 ### Backend Technologies
 - **FastAPI**: Modern, fast web framework for building APIs
-- **OpenAI API**: GPT-5 model integration with advanced reasoning
-- **OpenAI Agent SDK**: Node.js SDK for agent workflows
+- **OpenAI API**: o1 model integration with advanced reasoning
+- **OpenAI Agent SDK**: The new code-first framework for agentic workflows
 - **PyMuPDF (fitz)**: PDF text extraction and processing
 - **Uvicorn**: ASGI server for FastAPI
 
@@ -80,7 +80,7 @@ graph TB
 - **Python Requests**: HTTP client for API communication
 
 ### AI & ML Components
-- **OpenAI GPT-5**: Large language model with reasoning capabilities
+- **OpenAI o1**: Large language model with reasoning capabilities
 - **Vector Store**: OpenAI's managed vector database
 - **File Search Tool**: Semantic search across indexed documents
 - **Agent Reasoning**: Medium-effort reasoning for complex queries
@@ -229,7 +229,7 @@ curl -X POST "http://localhost:8000/query" \
 
 ### Agent Configuration
 The AI agent is configured in `run_agent.js`:
-- **Model**: GPT-5 with reasoning capabilities
+- **Model**: o1 with reasoning capabilities
 - **Reasoning Effort**: Medium (balanced performance/quality)
 - **Vector Store ID**: Configured for document search
 - **Instructions**: Optimized for research document analysis
@@ -301,15 +301,8 @@ This project is licensed under the Apache License 2.0 - see the [LICENSE](LICENS
 
 ## 🙏 Acknowledgments
 
-- OpenAI for providing the powerful GPT-5 model and Agent SDK
+- OpenAI for providing the powerful o1 model and Agent SDK
 - FastAPI team for the excellent web framework
 - Streamlit for the intuitive web interface framework
+**Built with ❤️ by the Insight RAG team**
 - PyMuPDF for robust PDF processing capabilities
-
-## 📞 Support
-
-For support, please open an issue in the GitHub repository or contact the development team.
-
----
-
-**Built with ❤️ by the Unthinkable team**

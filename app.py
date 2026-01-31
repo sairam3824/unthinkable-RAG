@@ -109,11 +109,21 @@ async def query_agent(prompt: str = Form(...)):
     """Call Node.js Agent SDK workflow"""
     if not prompt.strip():
         return JSONResponse({"error": "Prompt cannot be empty."}, status_code=400)
+    
     try:
+        # Get the vector store ID to pass to the agent
+        vs = get_or_create_vector_store(VECTOR_STORE_NAME)
+        vs_id = vs.id
+
+        # Merge current environment with the vector store ID
+        env = os.environ.copy()
+        env["VECTOR_STORE_ID"] = vs_id
+
         result = subprocess.run(
             ["node", "run_agent.js", prompt],
             capture_output=True,
-            text=True
+            text=True,
+            env=env
         )
         if result.returncode != 0:
             return JSONResponse({"error": result.stderr}, status_code=500)
